@@ -70,6 +70,19 @@ h2{font-size:clamp(28px,4vw,44px);line-height:1.08;letter-spacing:-.02em;margin:
 .pj .bigsub{color:var(--mut);font-size:13px;margin:-6px 0 0}
 .pj h3{margin:4px 0 0;font-size:20px}
 .pj p{margin:0;color:var(--mut);font-size:14.5px}
+.pj .proof{margin-top:2px}
+.pj .plabel{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.pj .proofrow{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.pj .proofrow img{height:64px;width:auto;border-radius:10px;border:1px solid var(--line);cursor:zoom-in;transition:.2s}
+.pj .proofrow img:hover{border-color:var(--red);transform:translateY(-2px)}
+.lightbox{position:fixed;inset:0;z-index:100;background:rgba(8,8,10,.92);display:none;align-items:center;justify-content:center;padding:24px}
+.lightbox.open{display:flex}
+.lightbox img{max-width:92vw;max-height:86vh;border-radius:12px;border:1px solid var(--line)}
+.lightbox button{background:var(--card);border:1px solid var(--line);color:var(--cream);width:42px;height:42px;border-radius:12px;font-size:19px;cursor:pointer;display:grid;place-items:center}
+.lightbox button:hover{border-color:var(--red)}
+.lightbox .lb-x{position:absolute;top:18px;right:22px}
+.lightbox .lb-nav{position:absolute;top:50%;transform:translateY(-50%)}
+.lightbox .lb-prev{left:18px}.lightbox .lb-next{right:18px}
 .kpis{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding:0}
 .kpis li{list-style:none;border:1px solid var(--line);border-radius:20px;padding:5px 12px;font-size:12px;color:var(--mut)}
 .about{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(24px,5vw,60px);align-items:start}
@@ -239,6 +252,14 @@ body{padding-bottom:0}
         <h3>XCAR Store</h3>
         <p data-i18n="p1d">Conversion and catalog sales campaigns on Meta for an automotive accessories store: 250+ purchases, 3.4% click-through rate, 18% lower customer acquisition cost and 40% revenue growth over four months.</p>
         <ul class="kpis"><li data-i18n="p1r">Role: Media Buyer</li><li>CTR 3.4%</li><li>CAC −18%</li><li>+40% <span data-i18n="rev">revenue</span></li></ul>
+        <div class="proof">
+          <span class="plabel" data-i18n="proof1">Proof from Ads Manager</span>
+          <div class="proofrow">
+            <img src="1-proof-xcar-1.jpg" alt="XCAR Store Meta Ads Manager: six completed ads with interaction results" loading="lazy">
+            <img src="2-proof-xcar-2.jpg" alt="XCAR Store ad 6 performance: 97 interactions at 2.28 EGP per interaction" loading="lazy">
+            <img src="3-proof-xcar-3.jpg" alt="XCAR Store ad 5 performance: 112 interactions at 2.28 EGP per interaction" loading="lazy">
+          </div>
+        </div>
       </article>
       <article class="pj">
         <span class="k" data-i18n="p2k">Meta Ads · Travel</span>
@@ -246,6 +267,14 @@ body{padding-bottom:0}
         <h3 data-i18n="p2t">Elghamry Tours — Umrah 1448 Campaigns</h3>
         <p data-i18n="p2d">Planned, managed and optimized Meta ads to generate messaging leads and increase Umrah bookings: 180+ qualified leads, 2.8x ROAS and 24% lower cost per lead through A/B testing of copy and creatives.</p>
         <ul class="kpis"><li data-i18n="p2r">Role: Media Buyer</li><li data-i18n="p2a">Messaging conversations</li><li data-i18n="p2b">Cost per result</li><li>ROAS 2.8x</li></ul>
+        <div class="proof">
+          <span class="plabel" data-i18n="proof2">Proof from Ads Manager</span>
+          <div class="proofrow">
+            <img src="4-proof-elghamry-1.jpg" alt="Elghamry Tours Meta Ads Manager: Umrah campaigns list with results" loading="lazy">
+            <img src="5-proof-elghamry-2.jpg" alt="Elghamry Tours campaign: 328 messaging conversations started at 8.18 EGP per conversation" loading="lazy">
+            <img src="6-proof-elghamry-3.jpg" alt="Elghamry Tours campaign: 237 messaging conversations started at 19.34 EGP per conversation" loading="lazy">
+          </div>
+        </div>
       </article>
       <article class="pj">
         <span class="k" data-i18n="p3k">Content · Social Media</span>
@@ -362,6 +391,12 @@ body{padding-bottom:0}
   <a class="wa" href="https://wa.me/201020058521" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.4Z"/></svg><span data-i18n="ctaw">WhatsApp</span></a>
   <a class="em" href="mailto:mohamedhagags1907@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 7.6L4.2 7v11h15.6V7L12 12.6ZM5.5 6.4l6.5 5 6.5-5h-13Z"/></svg></a>
 </div>
+<div class="lightbox" id="lb">
+  <button class="lb-x" id="lbX" aria-label="Close">&times;</button>
+  <button class="lb-nav lb-prev" id="lbP" aria-label="Previous">&#8249;</button>
+  <img id="lbImg" alt="">
+  <button class="lb-nav lb-next" id="lbN" aria-label="Next">&#8250;</button>
+</div>
 <script>
 (()=>{
 const $=s=>document.querySelector(s);
@@ -387,6 +422,15 @@ if(!RM&&"IntersectionObserver" in window){
 /* animated number counters */
 const countUp=el=>{const m=el.textContent.trim().match(/^([^\d]*)([\d.]+)(.*)$/);if(!m)return;const pre=m[1],target=parseFloat(m[2]),suf=m[3],dec=(m[2].split(".")[1]||"").length,D=1400;let t0=null;const step=t=>{if(t0===null)t0=t;const k=Math.min((t-t0)/D,1),e=1-Math.pow(1-k,3);el.textContent=pre+(target*e).toFixed(dec)+suf;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
 if(!RM&&"IntersectionObserver" in window){const cio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){setTimeout(()=>countUp(e.target),300);cio.unobserve(e.target)}}),{threshold:.6});document.querySelectorAll(".rb b").forEach(b=>cio.observe(b))}
+/* proof lightbox */
+const lb=$("#lb"),lbImg=$("#lbImg");let lbList=[],lbIdx=0;
+const lbOpen=(imgs,i)=>{lbList=imgs;lbIdx=i;lbImg.src=imgs[i].src;lbImg.alt=imgs[i].alt;lb.classList.add("open");document.body.style.overflow="hidden"};
+const lbClose=()=>{lb.classList.remove("open");document.body.style.overflow=""};
+const lbGo=d=>{lbIdx=(lbIdx+d+lbList.length)%lbList.length;lbImg.src=lbList[lbIdx].src;lbImg.alt=lbList[lbIdx].alt};
+document.querySelectorAll(".proofrow").forEach(r=>{const ims=[...r.querySelectorAll("img")];ims.forEach((im,i)=>im.onclick=()=>lbOpen(ims,i))});
+$("#lbX").onclick=lbClose;$("#lbP").onclick=e=>{e.stopPropagation();lbGo(-1)};$("#lbN").onclick=e=>{e.stopPropagation();lbGo(1)};
+lb.onclick=e=>{if(e.target===lb)lbClose()};
+addEventListener("keydown",e=>{if(!lb.classList.contains("open"))return;if(e.key==="Escape")lbClose();if(e.key==="ArrowLeft")lbGo(-1);if(e.key==="ArrowRight")lbGo(1)});
 })();
 </script>
 </body>
