@@ -9,6 +9,13 @@
 <meta property="og:description" content="Media buyer and performance marketer based in Egypt. Meta Ads, Google Ads, SEO and analytics.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0d0d10">
+<meta name="author" content="Mohamed Hagag">
+<link rel="canonical" href="https://mohamedhagag2000.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23e8452c'/%3E%3Ctext x='32' y='41' font-family='Arial' font-weight='800' font-size='26' text-anchor='middle' fill='%23fff'%3EMH%3C/text%3E%3C/svg%3E">
+<meta property="og:url" content="https://mohamedhagag2000.github.io/">
+<meta property="og:image" content="https://mohamedhagag2000.github.io/photo.jpg">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Mohamed Hagag","jobTitle":"Digital Marketing Specialist and Media Buyer","url":"https://mohamedhagag2000.github.io/","image":"https://mohamedhagag2000.github.io/photo.jpg","email":"mailto:mohamedhagags1907@gmail.com","telephone":"+201020058521","sameAs":["https://www.linkedin.com/in/mohamedhagag"],"knowsAbout":["Meta Ads","Google Ads","Performance Marketing","SEO","Marketing Analytics"],"address":{"@type":"PostalAddress","addressCountry":"EG"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
@@ -72,8 +79,11 @@ h2{font-size:clamp(28px,4vw,44px);line-height:1.08;letter-spacing:-.02em;margin:
 .pj p{margin:0;color:var(--mut);font-size:14.5px}
 .pj .proof{margin-top:2px}
 .pj .plabel{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
-.pj .proofrow{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
-.pj .proofrow img{height:64px;width:auto;border-radius:10px;border:1px solid var(--line);cursor:zoom-in;transition:.2s}
+.pj .proofrow{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.pj .proofrow img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:top left;border-radius:10px;border:1px solid var(--line);cursor:zoom-in;transition:.2s;background:var(--ink2)}
+.pj .proofrow img:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.pj .phint{display:block;margin:4px 0 0;font-size:12px;color:var(--mut)}
+@media(min-width:900px){#work .grid{grid-template-columns:repeat(2,1fr)}.svc{grid-template-columns:repeat(3,1fr)}}
 .pj .proofrow img:hover{border-color:var(--red);transform:translateY(-2px)}
 .lightbox{position:fixed;inset:0;z-index:100;background:rgba(8,8,10,.92);display:none;align-items:center;justify-content:center;padding:24px}
 .lightbox.open{display:flex}
@@ -83,6 +93,22 @@ h2{font-size:clamp(28px,4vw,44px);line-height:1.08;letter-spacing:-.02em;margin:
 .lightbox .lb-x{position:absolute;top:18px;right:22px}
 .lightbox .lb-nav{position:absolute;top:50%;transform:translateY(-50%)}
 .lightbox .lb-prev{left:18px}.lightbox .lb-next{right:18px}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding:0;list-style:none}
+.badges li{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);border-radius:30px;padding:7px 14px;font-size:13px;font-weight:700;color:var(--cream)}
+.badges li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--red)}
+.hire{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin:0 0 8px}
+.hire .hc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;gap:10px;transition:.2s}
+.hire .hc:hover{border-color:var(--red);transform:translateY(-3px)}
+.hire .hc .k{color:var(--red);font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.hire .hc h3{margin:0;font-size:21px}
+.hire .hc p{margin:0;color:var(--mut);font-size:14.5px}
+.hire .hc .btn{align-self:flex-start}.hire .hc .btn:first-of-type{margin-top:auto}.hire .hc .btn+.btn{margin-top:-2px}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px 20px}
+.steps li::before{content:"0" counter(s);color:var(--red);font-weight:800;font-size:13px}
+.steps h3{margin:6px 0 6px;font-size:17px}
+.steps p{margin:0;color:var(--mut);font-size:14px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 .kpis{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding:0}
 .kpis li{list-style:none;border:1px solid var(--line);border-radius:20px;padding:5px 12px;font-size:12px;color:var(--mut)}
 .about{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(24px,5vw,60px);align-items:start}
@@ -167,8 +193,11 @@ h1{font-size:clamp(34px,10.5vw,46px)}
 .ctabar .wa{flex:1;justify-content:center;padding:13px 18px;font-size:14px}
 body{padding-bottom:0}
 .foot{padding-bottom:96px}
+.pj .proofrow{gap:6px}.phint{font-size:11.5px}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.hero-l>*,.hero-r{opacity:1!important;transform:none!important}}
+@media(min-width:900px){#services .svc{grid-template-columns:repeat(3,1fr)}}
+.contact .lead{margin-bottom:26px}
 </style>
 </head>
 <body>
@@ -199,9 +228,16 @@ body{padding-bottom:0}
       <p class="role" data-i18n="role">Digital Marketing Specialist · Media Buyer</p>
       <p class="lead" data-i18n="hero_p">I plan, run and optimize paid campaigns on Meta and Google that bring more leads, more sales and better ROAS, for e-commerce, travel and service businesses in Egypt and beyond.</p>
       <div class="cta">
-        <a class="btn solid" href="https://wa.me/201020058521" target="_blank" rel="noopener"><span data-i18n="cta1">Let's talk on WhatsApp</span> <b>↗</b></a>
+        <a class="btn solid" href="https://wa.me/201020058521?text=Hi%20Mohamed%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener"><span data-i18n="cta1">Let's talk on WhatsApp</span> <b>↗</b></a>
         <a class="btn" href="#work"><span data-i18n="cta2">See my work</span></a>
+        <a class="btn" href="1-Mohamed_Hagag_CV.pdf" download="Mohamed_Hagag_CV.pdf"><span>Download CV</span> <b>↓</b></a>
+        <a class="btn" href="mailto:mohamedhagags1907@gmail.com?subject=Hiring%20inquiry%20for%20Mohamed%20Hagag"><span>Email me</span></a>
       </div>
+      <ul class="badges">
+        <li>Meta Certified Digital Marketing Associate</li>
+        <li>Open to remote or Cairo</li>
+        <li>Replies fast</li>
+      </ul>
     </div>
     <div class="hero-r">
       <div class="card">
@@ -253,11 +289,11 @@ body{padding-bottom:0}
         <p data-i18n="p1d">Conversion and catalog sales campaigns on Meta for an automotive accessories store: 250+ purchases, 3.4% click-through rate, 18% lower customer acquisition cost and 40% revenue growth over four months.</p>
         <ul class="kpis"><li data-i18n="p1r">Role: Media Buyer</li><li>CTR 3.4%</li><li>CAC −18%</li><li>+40% <span data-i18n="rev">revenue</span></li></ul>
         <div class="proof">
-          <span class="plabel" data-i18n="proof1">Proof from Ads Manager</span>
+          <span class="plabel" data-i18n="proof1">Proof from Ads Manager</span> <span class="phint">Tap to enlarge</span>
           <div class="proofrow">
-            <img src="1-proof-xcar-1.jpg" alt="XCAR Store Meta Ads Manager: six completed ads with interaction results" loading="lazy">
-            <img src="2-proof-xcar-2.jpg" alt="XCAR Store ad 6 performance: 97 interactions at 2.28 EGP per interaction" loading="lazy">
-            <img src="3-proof-xcar-3.jpg" alt="XCAR Store ad 5 performance: 112 interactions at 2.28 EGP per interaction" loading="lazy">
+            <img src="1-proof-xcar-1.jpg" alt="XCAR Store Meta Ads Manager: six completed ads with interaction results" loading="lazy" tabindex="0" role="button">
+            <img src="2-proof-xcar-2.jpg" alt="XCAR Store ad 6 performance: 97 interactions at 2.28 EGP per interaction" loading="lazy" tabindex="0" role="button">
+            <img src="3-proof-xcar-3.jpg" alt="XCAR Store ad 5 performance: 112 interactions at 2.28 EGP per interaction" loading="lazy" tabindex="0" role="button">
           </div>
         </div>
       </article>
@@ -268,11 +304,11 @@ body{padding-bottom:0}
         <p data-i18n="p2d">Planned, managed and optimized Meta ads to generate messaging leads and increase Umrah bookings: 180+ qualified leads, 2.8x ROAS and 24% lower cost per lead through A/B testing of copy and creatives.</p>
         <ul class="kpis"><li data-i18n="p2r">Role: Media Buyer</li><li data-i18n="p2a">Messaging conversations</li><li data-i18n="p2b">Cost per result</li><li>ROAS 2.8x</li></ul>
         <div class="proof">
-          <span class="plabel" data-i18n="proof2">Proof from Ads Manager</span>
+          <span class="plabel" data-i18n="proof2">Proof from Ads Manager</span> <span class="phint">Tap to enlarge</span>
           <div class="proofrow">
-            <img src="4-proof-elghamry-1.jpg" alt="Elghamry Tours Meta Ads Manager: Umrah campaigns list with results" loading="lazy">
-            <img src="5-proof-elghamry-2.jpg" alt="Elghamry Tours campaign: 328 messaging conversations started at 8.18 EGP per conversation" loading="lazy">
-            <img src="6-proof-elghamry-3.jpg" alt="Elghamry Tours campaign: 237 messaging conversations started at 19.34 EGP per conversation" loading="lazy">
+            <img src="4-proof-elghamry-1.jpg" alt="Elghamry Tours Meta Ads Manager: Umrah campaigns list with results" loading="lazy" tabindex="0" role="button">
+            <img src="5-proof-elghamry-2.jpg" alt="Elghamry Tours campaign: 328 messaging conversations started at 8.18 EGP per conversation" loading="lazy" tabindex="0" role="button">
+            <img src="6-proof-elghamry-3.jpg" alt="Elghamry Tours campaign: 237 messaging conversations started at 19.34 EGP per conversation" loading="lazy" tabindex="0" role="button">
           </div>
         </div>
       </article>
@@ -293,9 +329,25 @@ body{padding-bottom:0}
     </div>
   </div>
 </section>
-<section class="sec" id="about">
+<section class="sec" id="process">
   <div class="wrap">
-    <p class="eyebrow"><b>03</b> <span data-i18n="nav_about">About</span></p>
+    <div class="sechead">
+      <div><p class="eyebrow"><b>03</b> <span>How I work</span></p><h2>A simple process, clear reporting.</h2></div>
+      <p>What a client or team gets when we work together.</p>
+    </div>
+    <ol class="steps">
+      <li><h3>Audit</h3><p>Goals, audience, offer and any existing ad account reviewed first.</p></li>
+      <li><h3>Plan</h3><p>Campaign structure, budget split and creative tests agreed up front.</p></li>
+      <li><h3>Launch</h3><p>Meta and Google campaigns built with tracking set up correctly.</p></li>
+      <li><h3>Optimize</h3><p>Weekly A/B tests on copy, creatives and audiences to lower cost per result.</p></li>
+      <li><h3>Report</h3><p>Plain reports on spend, results and next steps, so you know where every pound went.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec alt" id="about">
+  <div class="wrap">
+    <p class="eyebrow"><b>04</b> <span data-i18n="nav_about">About</span></p>
     <div class="about">
       <h2 data-i18n="about_h">Strategy, creativity and data in every campaign.</h2>
       <div>
@@ -306,9 +358,9 @@ body{padding-bottom:0}
   </div>
 </section>
 
-<section class="sec alt" id="services">
+<section class="sec" id="services">
   <div class="wrap">
-    <p class="eyebrow"><b>04</b> <span data-i18n="nav_sv">Services</span></p>
+    <p class="eyebrow"><b>05</b> <span data-i18n="nav_sv">Services</span></p>
     <div class="sechead">
       <h2 data-i18n="sv_h">What I can do for your business.</h2>
     </div>
@@ -323,9 +375,9 @@ body{padding-bottom:0}
   </div>
 </section>
 
-<section class="sec" id="experience">
+<section class="sec alt" id="experience">
   <div class="wrap">
-    <p class="eyebrow"><b>05</b> <span data-i18n="nav_exp">Experience</span></p>
+    <p class="eyebrow"><b>06</b> <span data-i18n="nav_exp">Experience</span></p>
     <h2 data-i18n="exp_h" style="margin-bottom:26px">Where I've worked.</h2>
     <ol class="tl">
       <li><time data-i18n="t1">2023 – Present</time><div><h3 data-i18n="e1t">Freelance Digital Marketing Specialist (Media Buyer)</h3><p data-i18n="e1d">Paid Meta and Google campaigns for client accounts in e-commerce, travel and retail. About six months of hands-on client campaign work: audience targeting, lookalikes, retargeting, A/B testing and performance reporting on CPC, CTR and ROAS, delivering 100% of project milestones across 8+ client accounts.</p></div></li>
@@ -334,9 +386,9 @@ body{padding-bottom:0}
   </div>
 </section>
 
-<section class="sec alt" id="education">
+<section class="sec" id="education">
   <div class="wrap">
-    <p class="eyebrow"><b>06</b> <span data-i18n="nav_edu">Education & Certificates</span></p>
+    <p class="eyebrow"><b>07</b> <span data-i18n="nav_edu">Education & Certificates</span></p>
     <h2 data-i18n="edu_h" style="margin-bottom:26px">Training and credentials.</h2>
     <ol class="tl">
       <li><time>2026</time><div><h3 data-i18n="ed1">Digilians — Digital Marketing Diploma</h3><p data-i18n="ed1d">In collaboration with the Ministry of Communications and Information Technology (MCIT) and the Egyptian Military Academy. Focused on media buying, performance marketing, SEO, Google Ads, Meta Ads, analytics and data-driven marketing strategies.</p></div></li>
@@ -351,9 +403,9 @@ body{padding-bottom:0}
     </div>
   </div>
 </section>
-<section class="sec" id="toolkit">
+<section class="sec alt" id="toolkit">
   <div class="wrap">
-    <p class="eyebrow"><b>07</b> <span data-i18n="nav_tools">Skills</span></p>
+    <p class="eyebrow"><b>08</b> <span data-i18n="nav_tools">Skills</span></p>
     <h2 data-i18n="tools_h" style="margin-bottom:26px">What I work with.</h2>
     <div class="skills">
       <div>
@@ -372,13 +424,18 @@ body{padding-bottom:0}
   </div>
 </section>
 
-<section class="sec alt contact" id="contact">
+<section class="sec contact" id="contact">
   <div class="wrap">
-    <p class="eyebrow"><b>08</b> <span data-i18n="nav_contact">Contact</span></p>
+    <p class="eyebrow"><b>09</b> <span data-i18n="nav_contact">Contact</span></p>
     <h2 data-i18n="c_h">Let's grow your business.</h2>
     <p class="lead" data-i18n="c_p">Open to full-time roles and freelance projects, remote or on-site in Egypt. Send a short brief and I reply fast.</p>
+    <div class="hire">
+      <div class="hc"><span class="k">Hiring managers</span><h3>Looking for a media buyer?</h3><p>Open to full-time and part-time media buying roles, remote or on-site in Cairo. CV available to download. Happy to walk through the campaigns above.</p><a class="btn solid" href="mailto:mohamedhagags1907@gmail.com?subject=Media%20buyer%20role%20for%20Mohamed%20Hagag">Email about a role <b>↗</b></a>
+<a class="btn" href="1-Mohamed_Hagag_CV.pdf" download="Mohamed_Hagag_CV.pdf">Download CV <b>↓</b></a></div>
+      <div class="hc"><span class="k">Clients</span><h3>Need ads that bring leads or sales?</h3><p>Send a short brief with your offer, budget and goal. I reply with a plan and a clear first step.</p><a class="btn solid" href="https://wa.me/201020058521?text=Hi%20Mohamed%2C%20I%20have%20a%20project%20for%20ads." target="_blank" rel="noopener">Send a brief on WhatsApp <b>↗</b></a></div>
+    </div>
     <div class="reach">
-      <a class="rc wa" href="https://wa.me/201020058521" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.4Z"/></svg></i><span><b data-i18n="wa">WhatsApp</b><small dir="ltr">+20 102 005 8521</small></span><em>↗</em></a>
+      <a class="rc wa" href="https://wa.me/201020058521?text=Hi%20Mohamed%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.4Z"/></svg></i><span><b data-i18n="wa">WhatsApp</b><small dir="ltr">+20 102 005 8521</small></span><em>↗</em></a>
       <a class="rc lk" href="https://www.linkedin.com/in/mohamedhagag" target="_blank" rel="noopener"><i style="background:#0a66c2"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm6 0h3.8v1.65h.05c.53-.95 1.83-1.95 3.77-1.95C20.4 8.7 21 11.05 21 14.15V21h-4v-6.1c0-1.46-.03-3.34-2.04-3.34-2.04 0-2.35 1.59-2.35 3.23V21H9V9Z"/></svg></i><span><b>LinkedIn</b><small>linkedin.com/in/mohamedhagag</small></span><em>↗</em></a>
       <a class="rc em" href="mailto:mohamedhagags1907@gmail.com"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 7.6L4.2 7v11h15.6V7L12 12.6ZM5.5 6.4l6.5 5 6.5-5h-13Z"/></svg></i><span><b data-i18n="em">Email</b><small>mohamedhagags1907@gmail.com</small></span><em>↗</em></a>
     </div>
@@ -388,7 +445,7 @@ body{padding-bottom:0}
 <footer class="foot"><span>© <span id="yr">2026</span> Mohamed Hagag</span><a href="#top" data-i18n="totop">Back to top ↑</a></footer>
 <div class="ctabar" id="ctabar" aria-label="Quick contact">
   <span class="lbl" data-i18n="ctal">Open for work</span>
-  <a class="wa" href="https://wa.me/201020058521" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.4Z"/></svg><span data-i18n="ctaw">WhatsApp</span></a>
+  <a class="wa" href="https://wa.me/201020058521?text=Hi%20Mohamed%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.4Z"/></svg><span data-i18n="ctaw">WhatsApp</span></a>
   <a class="em" href="mailto:mohamedhagags1907@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm9 7.6L4.2 7v11h15.6V7L12 12.6ZM5.5 6.4l6.5 5 6.5-5h-13Z"/></svg></a>
 </div>
 <div class="lightbox" id="lb">
@@ -427,7 +484,7 @@ const lb=$("#lb"),lbImg=$("#lbImg");let lbList=[],lbIdx=0;
 const lbOpen=(imgs,i)=>{lbList=imgs;lbIdx=i;lbImg.src=imgs[i].src;lbImg.alt=imgs[i].alt;lb.classList.add("open");document.body.style.overflow="hidden"};
 const lbClose=()=>{lb.classList.remove("open");document.body.style.overflow=""};
 const lbGo=d=>{lbIdx=(lbIdx+d+lbList.length)%lbList.length;lbImg.src=lbList[lbIdx].src;lbImg.alt=lbList[lbIdx].alt};
-document.querySelectorAll(".proofrow").forEach(r=>{const ims=[...r.querySelectorAll("img")];ims.forEach((im,i)=>im.onclick=()=>lbOpen(ims,i))});
+document.querySelectorAll(".proofrow").forEach(r=>{const ims=[...r.querySelectorAll("img")];ims.forEach((im,i)=>{im.onclick=()=>lbOpen(ims,i);im.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();lbOpen(ims,i)}}})});
 $("#lbX").onclick=lbClose;$("#lbP").onclick=e=>{e.stopPropagation();lbGo(-1)};$("#lbN").onclick=e=>{e.stopPropagation();lbGo(1)};
 lb.onclick=e=>{if(e.target===lb)lbClose()};
 addEventListener("keydown",e=>{if(!lb.classList.contains("open"))return;if(e.key==="Escape")lbClose();if(e.key==="ArrowLeft")lbGo(-1);if(e.key==="ArrowRight")lbGo(1)});
